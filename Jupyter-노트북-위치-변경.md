@@ -1,1 +1,1 @@
-[주피터 노트북  폴더 위치변경 ](https://blog.naver.com/PostView.nhn?blogId=resumet&logNo=221841065504)
+[주피터 노트북  폴더 위치변경 ](https://ooyoung.tistory.com/7)
